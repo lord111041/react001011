@@ -1,0 +1,14 @@
+{
+  "header": {
+    "logo": "ЛОГО",
+    "home": "Главная",
+    "about": "О нас",
+    "portfolio": "Портфолио"
+  },
+
+  "section": {
+    "Work that we produce for our clients": "Работа, которую мы выполняем для наших клиентов",
+    "loremText": "Lorem Ipsum — это просто фиктивный текст полиграфической и наборной индустрии. Lorem Ipsum был стандартом в отрасли.",
+    "Get more details": "Подробнее"
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "header": {
+    "logo": "LOGO",
+    "home": "Home",
+    "about": "About us",
+    "portfolio": "Portfolio"
+  },
+  
+  "section": {
+    "Work that we produce for our clients": "Work that we produce for our clients",
+    "loremText": "Lorem Ipsum is simply dummy text of the printing and typesetting industry Lorem Ipsum has been the industrys standard.",
+    "Get more details": "Get more details"
+  }
+}

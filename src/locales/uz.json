@@ -1,0 +1,14 @@
+{
+  "header": {
+    "logo": "LOGO",
+    "home": "Bosh sahifa",
+    "about": "Biz haqimizda",
+    "portfolio": "Portfolio"
+  },
+
+  "section": {
+    "Work that we produce for our clients": "Mijozlarimiz uchun yaratgan ishlarimiz",
+    "loremText": "Lorem Ipsum — bu bosma va matn terish sanoatida foydalaniladigan shunchaki namunaviy matndir. Lorem Ipsum sanoat standarti bo‘lib kelgan.",
+    "Get more details": "Batafsil ma'lumot"
+  }
+}
